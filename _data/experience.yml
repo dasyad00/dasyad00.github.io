@@ -1,17 +1,18 @@
 - company: Alltrons
   positions:
   - name: Software Engineer
-    date: 2022 Nov - Present
+    date: Nov 2022 - Present
     description:
-    - Develop native API bindings for Flutter (with dart:ffi) and Android (with Kotlin JNI)
-    - Create REST APIs with Java Spring Boot
-    - Manage web server deployments on Linux virtual machines
-    - "Technologies: Dart, C++, Java (Spring boot)"
+    - Develop and maintain C++ libraries for ROS-based autonomous robot systems; implement firmware for ESP32 microcontrollers
+    - Automate infrastructure provisioning and configuration with Terraform and Ansible; manage Linux servers and Docker deployments
+    - Build and maintain REST APIs with Java Spring Boot and FastAPI; develop React-based frontends
+    - Build computation-heavy mobile applications with Flutter and C++; port open-source libraries to Dart
+    - "Technologies: Ansible, Docker, Terraform, Dart, C/C++, Python, Kotlin (Android), Java (Spring boot)"
 
 - company: MindYourPass
   positions:
   - name: Software Developer
-    date: 2020 Aug - 2022 Aug
+    date: Aug 2020 - Aug 2022
     description:
     - Develop the Android front-end application in Kotlin for generating user passwords.
     - Design and plan the UX of the mobile application, including internationalization, 
