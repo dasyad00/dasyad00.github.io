@@ -19,18 +19,60 @@ work:
     link: ""
 
 opensource:
-  - name: "Example: some-library"
-    role: "Bug fix"
-    date: "2024"
+  - name: walter-esp-idf
+    date: 2025-2026
     description:
-      - Fixed a crash that occurred when parsing malformed input. Replace with a real contribution.
-    link: "https://github.com/example/some-library/pull/1"
-    technologies: ["C++"]
+      - Add support for passing extra HTTP headers to the modem on the QuickSpot Walter
+      - Fix overflow caused by incorrect integer size
+    link: "https://github.com/QuickSpot/walter-esp-idf/pulls?q=is%3Apr+author%3Adasyad00"
+    technologies: ["ESP32", "C++"]
+  
+  - name: fastforge
+    date: 2026
+    description:
+      - "Fix MakeError when lib directory contains a folder (eg. cmake) by skipping processing directories"
+    link: "https://github.com/fastforgedev/fastforge/pulls?q=is%3Apr+author%3Adasyad00"
+    technologies: ["Linux", "AppImage", "Dart"]
+
+  - name: terraform-provider-aws
+    date: 2026
+    description:
+      - "Fix ValidationException when updating record_fields in aws_cloudwatch_log_delivery: remove s3DeliveryConfiguration if not changed"
+    link: "https://github.com/hashicorp/terraform-provider-aws/pulls?q=is%3Apr+author%3Adasyad00"
+    technologies: ["Terraform", "Go"]
+  
+  - name: dnscontrol
+    date: 2026
+    description:
+      - "Fix TypeScript definition of TXT record"
+    link: "https://github.com/DNSControl/dnscontrol/pulls?q=is%3Apr+author%3Adasyad00"
+    technologies: ["TypeScript"]
+
+  - name: flutter/packages
+    date: 2024-2026
+    description:
+      - "camera_android_camerax: Implemented FPS setting for image preview, streaming, and video recording"
+      - "camera_android_camerax: Fix camera name retrieval"
+      - "camera_windows: Fix black bars on camera preview"
+    link: "https://github.com/flutter/packages/pulls?q=is%3Apr+author%3Adasyad00"
+    technologies: ["Windows", "C++", "Android", "Kotlin", "Flutter", "Dart"]
 
 personal:
-  - name: "Example: this website"
+  - name: "dasyad.me"
     date: "2021 - Present"
     description:
-      - My personal site, built with Jekyll. Replace with a real personal project.
+      - My personal site (this site!), based on <a href="https://github.com/Phlow/simplicity">Phlow/simplicity</a>
     link: "https://github.com/dasyad00/dasyad00.github.io"
     technologies: ["Jekyll", "Ruby"]
+
+  - name: clouddirstat
+    description:
+      - An online tool to track and optimize your cloud storage usage
+    link: https://github.com/dasyad00/clouddirstat
+    technologies: ["React", "TypeScript"]
+  
+  - name: "anbi-giftenteller"
+    description:
+      - Bereken je totale giften voor belastingaftrek
+    link: "https://github.com/dasyad00/anbi-giftenteller"
+    technologies: ["React", "TypeScript"]
