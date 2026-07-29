@@ -1,0 +1,113 @@
+---
+layout: default
+---
+<style>
+    .resume-item {
+        display: flex;
+        flex-wrap: wrap;
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .resume-item-title {
+        font-size: 1.25em;
+        margin-top: 12px;
+        margin-bottom: 12px;
+    }
+
+    .resume-subitem {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .resume-subitem .title {
+        font-size: 1.125em;
+    }
+
+    .resume-subitem .date {
+        font-size: 0.75em;
+    }
+
+    .resume-subitem ul {
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
+    }
+
+    .resume-subitem .description {
+        font-size: 0.75em;
+        margin: 0;
+    }
+
+    .resume-subitem .tech-list {
+        margin: 0.5em 0 0;
+        padding: 0;
+        list-style-type: none;
+    }
+
+    .resume-subitem .tech-list li {
+        display: inline-block;
+        font-size: 0.7em;
+        padding: 0.1em 0.6em;
+        margin: 0 0.4em 0.4em 0;
+        border-radius: 3px;
+        background-color: rgba(127, 127, 127, 0.15);
+    }
+
+    .resume-subitem .project-link {
+        font-size: 0.75em;
+    }
+</style>
+<main role="main" id="content" class="row">
+    <div class="medium-8 medium-centered columns">
+        <h1 itemprop="name headline">{{ page.title | remove: '<p>' | remove: '</p>' }}</h1>
+        <div class="main-content" itemprop="articleSection">
+            {{ content }}
+
+            {% assign portfolio_sections = "work|opensource|personal" | split: "|" %}
+            {% assign portfolio_titles = "Work|Open Source|Personal Projects" | split: "|" %}
+
+            {% for key in portfolio_sections %}
+            {% assign items = site.data.portfolio[key] %}
+            {% if items and items.size > 0 %}
+            <section class="content-section">
+                <header class="section-header">
+                    <h2>{{ portfolio_titles[forloop.index0] }}</h2>
+                </header>
+                {% for project in items %}
+                <div class="resume-item">
+                    <div class="resume-subitem">
+                        <div class="title">
+                            {{ project.name }}
+                            {% if project.company %}<span class="date"> — {{ project.company }}</span>{% endif %}
+                            {% if project.role %}<span class="date"> — {{ project.role }}</span>{% endif %}
+                        </div>
+                        <div class="date">{{ project.date }}</div>
+
+                        {% if project.description %}
+                        <ul>
+                            {% for line in project.description %}
+                            <li class="description">{{ line }}</li>
+                            {% endfor %}
+                        </ul>
+                        {% endif %}
+
+                        {% if project.technologies %}
+                        <ul class="tech-list">
+                            {% for tech in project.technologies %}
+                            <li>{{ tech }}</li>
+                            {% endfor %}
+                        </ul>
+                        {% endif %}
+
+                        {% if project.link and project.link != "" %}
+                        <p class="project-link"><a href="{{ project.link }}" target="_blank" rel="noopener">{{ project.link }}</a></p>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endfor %}
+            </section>
+            {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</main>

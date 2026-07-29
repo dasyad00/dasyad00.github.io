@@ -1,6 +1,9 @@
 - name: "About me"
   url: "/info/"
 
+- name: "Portfolio"
+  url: "/portfolio/"
+
 - name: "Contact"
   url: "/contact/"
 

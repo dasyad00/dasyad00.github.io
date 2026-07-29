@@ -1,0 +1,36 @@
+# Portfolio data — shown on /portfolio/
+#
+# PLACEHOLDER CONTENT: the entries below are examples only. Replace the
+# name/date/description/link/technologies fields with your actual projects,
+# then delete this comment.
+#
+# work        — projects done as part of a job
+# opensource  — contributions to other people's projects (PRs, bug fixes, etc.)
+# personal    — side projects / things you built on your own
+
+work:
+  - name: "Example: Fleet telemetry dashboard"
+    company: "Alltrons"
+    date: "2023"
+    description:
+      - Built a React dashboard to visualize live telemetry from a fleet of ROS-based robots.
+      - Replace this with a real project you worked on at Alltrons or MindYourPass.
+    technologies: ["React", "FastAPI", "ROS"]
+    link: ""
+
+opensource:
+  - name: "Example: some-library"
+    role: "Bug fix"
+    date: "2024"
+    description:
+      - Fixed a crash that occurred when parsing malformed input. Replace with a real contribution.
+    link: "https://github.com/example/some-library/pull/1"
+    technologies: ["C++"]
+
+personal:
+  - name: "Example: this website"
+    date: "2021 - Present"
+    description:
+      - My personal site, built with Jekyll. Replace with a real personal project.
+    link: "https://github.com/dasyad00/dasyad00.github.io"
+    technologies: ["Jekyll", "Ruby"]
